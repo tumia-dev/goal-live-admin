@@ -1,6 +1,6 @@
 # Goal Live — espace super administrateur
 
-Site statique publié sur GitHub Pages : https://tumia-dev.github.io/goal-live-admin/
+Site statique publié sur Firebase Hosting : https://goal-live-admin.web.app/
 
 - Connexion : Supabase Auth (e-mail + mot de passe), un seul compte autorisé.
 - Ce dépôt est public : il ne contient **aucune clé secrète**. La clé `sb_publishable_…`
